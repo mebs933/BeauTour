@@ -1,0 +1,24 @@
+
+> portfolio@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1015ms
+ GET / 200 in 1359ms (compile: 813ms, render: 545ms)
+ HEAD /models/card_blister.glb 404 in 501ms (compile: 150ms, render: 352ms)
+ HEAD /models/card_blister.glb 404 in 507ms (compile: 219ms, render: 288ms)
+ HEAD /models/nav_pill.glb 404 in 516ms (compile: 250ms, render: 266ms)
+ HEAD /models/card_blister.glb 404 in 516ms (compile: 270ms, render: 246ms)
+ HEAD /models/nav_pill.glb 404 in 532ms (compile: 311ms, render: 221ms)
+ HEAD /models/nav_pill.glb 404 in 531ms (compile: 340ms, render: 190ms)
+ GET / 200 in 75ms (compile: 5ms, render: 70ms)
+ HEAD /models/nav_pill.glb 404 in 199ms (compile: 19ms, render: 180ms)
+ HEAD /models/nav_pill.glb 404 in 204ms (compile: 62ms, render: 142ms)
+ HEAD /models/nav_pill.glb 404 in 315ms (compile: 156ms, render: 159ms)
+ HEAD /models/card_blister.glb 404 in 437ms (compile: 217ms, render: 220ms)
+ HEAD /models/card_blister.glb 404 in 443ms (compile: 256ms, render: 187ms)
+ HEAD /models/card_blister.glb 404 in 333ms (compile: 236ms, render: 97ms)
